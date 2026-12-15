@@ -25,4 +25,7 @@ Thumbs.db
 .env.*
 
 .vscode/
-data/processed/run_metadata/
+data/processed/run_metadata/# Licensed market data (ADR-001): never commit
+data/raw/
+data/processed/
+outputs/*.csv
